@@ -1,2 +1,2 @@
 # jewellery-website
-i created a jewelery website .to see the website visit https://invitationcard23.netlify.app/
+An elegant e-commerce landing page for a jewellery brand. Link: https://invitationcard23.netlify.app/
